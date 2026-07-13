@@ -74,6 +74,7 @@
 ### Developer Tools
 
 - [bat](https://github.com/sharkdp/bat) - `cat` clone with syntax highlighting and Git integration.
+- [codex-profiles](https://github.com/Ducksss/codex-profiles) - Manage named Codex homes and separate ChatGPT Desktop windows without copying tokens.
 - [delta](https://github.com/dandavison/delta) - Syntax-highlighting pager for Git and diff outputs.
 - [fd](https://github.com/sharkdp/fd) - Simple, fast, and user-friendly alternative to `find`.
 - [httpie](https://github.com/httpie/cli) - Human-friendly command-line HTTP client for APIs and web services.
